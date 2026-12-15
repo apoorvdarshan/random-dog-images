@@ -153,6 +153,27 @@ footer.social-footer h2 {
   text-transform: uppercase;
 }
 
+/* Visitor count: its line is kept from the start and fades in once the count loads, so nothing shifts */
+.visits {
+  min-height: 1rem;
+  margin-top: 0.4rem;
+  font-size: 0.7rem;
+  line-height: 1rem;
+  letter-spacing: 1px;
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+
+.visits.loaded {
+  opacity: 0.85;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .visits {
+    transition: none;
+  }
+}
+
 /* Responsive */
 @media (max-width: 600px) {
   h1 {
@@ -194,6 +215,10 @@ footer.social-footer h2 {
 
   .credit {
     font-size: 0.75rem;
+  }
+
+  .visits {
+    font-size: 0.65rem;
   }
 }
 
