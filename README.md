@@ -4,7 +4,7 @@ A playful and responsive web app that fetches random dog images using the [Dog C
 
 ## 🔗 Live Demo
 
-🌐 [https://random-dog-images.apoorvdarshan.com](https://random-dog-images.apoorvdarshan.com)
+🌐 [https://apoorvdarshan.github.io/random-dog-images/](https://apoorvdarshan.github.io/random-dog-images/)
 
 ## 💻 Source Code
 
